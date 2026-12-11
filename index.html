@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Siege Blueprints</title>
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand"><span class="brand-mark">▦</span> Siege Blueprints</a>
+    <input id="search" type="search" placeholder="Search maps…" autocomplete="off" />
+    <a href="#/" id="back" class="back" hidden>← All maps</a>
+  </header>
+
+  <!-- Grid of maps -->
+  <main id="grid-view" class="grid-view">
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <!-- Single map: floors stacked top → bottom -->
+  <main id="map-view" class="map-view" hidden>
+    <nav id="floor-nav" class="floor-nav" aria-label="Floors"></nav>
+    <div id="floors" class="floors"></div>
+  </main>
+
+  <!-- Zoom / pan lightbox -->
+  <div id="zoom" class="zoom" hidden>
+    <div class="zoom-bar">
+      <span id="zoom-title"></span>
+      <span class="zoom-hint">Scroll to zoom · drag to pan · double-click to reset · Esc to close</span>
+      <button id="zoom-close" aria-label="Close">✕</button>
+    </div>
+    <div id="zoom-stage" class="zoom-stage"><img id="zoom-img" alt="" draggable="false" /></div>
+  </div>
+
+  <script src="maps.js?v=4"></script>
+  <script src="app.js?v=4"></script>
+</body>
+</html>
